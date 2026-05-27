@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+
+{% block content%}
+<h1>Editar Miembro</h1>
+
+<form method="POST">
+
+    <label>Nombre:</label>
+    <input type="text" name="nombre" value="{{ miembro.nombre }}">
+
+    <br><br>
+
+    <label>Email:</label>
+    <input type="email" name="email" value="{{ miembro.email }}">
+
+    <br><br>
+
+    <button type="submit">
+        Actualizar
+    </button>
+
+</form>
+{% endblock%}
